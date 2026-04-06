@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -38.4, "left": -158.36, "attrs": {} },
+    { "type": "board-bmp180", "id": "bmp1", "top": 15.04, "left": 29.06, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "bmp1:SDA", "esp:21", "green", [ "h0" ] ],
+    [ "esp:22", "bmp1:SCL", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
